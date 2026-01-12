@@ -6,7 +6,7 @@
 <h3 align="center">🚀 Computer Science Student | Developer | Tech Explorer</h3>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=VishwajeetSingh&label=Profile%20Views&color=blueviolet&style=flat" />
+  <img src="https://komarev.com/ghpvc/?username=VishwajeetKumar&label=Profile%20Views&color=blueviolet&style=flat" />
 </p>
 
 ---
@@ -46,8 +46,8 @@
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=VishwajeetSingh&show_icons=true&theme=radical" width="48%" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=VishwajeetSingh&theme=radical" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api?username=VishwajeetKumar&show_icons=true&theme=radical" width="48%" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=VishwajeetKumar&theme=radical" width="48%" />
 </p>
 
 ---
