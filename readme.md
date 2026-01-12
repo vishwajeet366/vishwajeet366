@@ -1,44 +1,45 @@
-<!-- Profile Banner -->
+<!-- Banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7F00FF,100:E100FF&height=200&section=header&text=Vishwajeet%20Singh&fontSize=42&fontColor=ffffff&animation=fadeIn" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,100:2c5364&height=200&section=header&text=Vishwajeet%20Kumar&fontSize=42&fontColor=ffffff&animation=fadeIn" />
 </p>
 
-<h3 align="center">🚀 Computer Science Student | Developer | Tech Explorer</h3>
+<h3 align="center">🚀 Web Developer | Data Analytics Enthusiast</h3>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=VishwajeetKumar&label=Profile%20Views&color=blueviolet&style=flat" />
+  Turning ideas into responsive web apps and meaningful data insights.
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=vishwajeet366&label=Profile%20Views&color=2c5364&style=flat" />
 </p>
 
 ---
 
 ## 👨‍💻 About Me
 
-- 🎓 Computer Science Student
-- 💡 Interested in **Software Development, Microcontrollers & Embedded Systems**
-- 📘 Studying **COMA – Microprocessors & Microcontrollers**
-- 🧠 Always learning new technologies
-- 🛠️ Working on real-world projects like **Pharmacy Management System**
+- 💻 Passionate Web Developer & UI/UX Designer  
+- 📊 Strong interest in Data Analytics & Visualization  
+- 🧠 Love solving real-world problems with code  
+- 🚀 Continuously learning new tools & technologies  
+- 🎯 Goal: Become a Full-Stack Web Developer & Data Analyst  
 
 ---
 
-## 🛠️ Tech Stack
+## 🛠 Tech Stack
 
-### Languages
-
+### Web Development
 <p>
-  <img src="https://skillicons.dev/icons?i=c,cpp,java,python,js" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,bootstrap,php,react" />
 </p>
 
-### Web
-
+### Data Analytics
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,bootstrap,react" />
+  <img src="https://skillicons.dev/icons?i=python,mysql,excel" />
 </p>
 
-### Tools & Platforms
-
+### Tools
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,mysql" />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode" />
 </p>
 
 ---
@@ -46,26 +47,26 @@
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=VishwajeetKumar&show_icons=true&theme=radical" width="48%" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=VishwajeetKumar&theme=radical" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api?username=vishwajeet366&show_icons=true&theme=tokyonight" width="48%" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=vishwajeet366&theme=tokyonight" width="48%" />
 </p>
 
 ---
 
-## 📌 Featured Projects
+## 🚀 Featured Projects
 
-| Project                       | Description                                   |
-| ----------------------------- | --------------------------------------------- |
-| 💊 Pharmacy Management System | Complete billing, inventory & user management |
-| 🧠 COMA Practicals            | Microprocessor & Microcontroller programs     |
-| 🌐 Web Apps                   | HTML, CSS & JS based mini projects            |
+| Project | Description |
+|--------|------------|
+| 🍔 FoodExpress | Full-stack online food ordering system |
+| 📊 Data Analytics Projects | Python, Excel & MySQL analysis dashboards |
+| 🌐 Web UI Projects | Responsive portfolio & business websites |
 
 ---
 
 ## 🌐 Connect With Me
 
 <p align="center">
-  <a href="https://github.com/https://github.com/vishwajeet366/"><img src="https://skillicons.dev/icons?i=github" /></a>
+  <a href="https://github.com/vishwajeet366"><img src="https://skillicons.dev/icons?i=github" /></a>
   <a href="#"><img src="https://skillicons.dev/icons?i=linkedin" /></a>
   <a href="#"><img src="https://skillicons.dev/icons?i=instagram" /></a>
 </p>
@@ -73,10 +74,10 @@
 ---
 
 <p align="center">
-  💜 *“Code. Learn. Build. Repeat.”* 💜
+  💙 *"Build Smart. Analyze Better. Grow Faster."* 💙
 </p>
 
 <!-- Footer -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:E100FF,100:7F00FF&height=120&section=footer"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,100:0f2027&height=120&section=footer"/>
 </p>
